@@ -3,11 +3,7 @@ Built a machine learning model in Python that automatically colorizes grayscale 
 
 **Goal:** Prove you understand Deep Learning (CNNs, Autoencoders, Color Spaces).
 
-**Step 1:** Create a new GitHub repository named `deep-learning-image-colorization`.
-**Step 2:** Create a file named `README.md`.
-**Step 3:** Paste this content.
 
-```markdown
 # 🎨 Auto-Colorization of B&W Images
 
 **Status:** Completed Project (Archived)
